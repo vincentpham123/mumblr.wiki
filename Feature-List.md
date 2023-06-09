@@ -26,5 +26,7 @@ Mumblr, a Tumblr clone, is a microblogging application that allows users to publ
 
 ### 6. Search Users 
   + Users can search for other users through text to see that user's profile
+### 7. Direct messages
++ Users can send direct messages to other users
 
 ### 7. Production README 
