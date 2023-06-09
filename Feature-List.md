@@ -21,7 +21,7 @@ Mumblr, a Tumblr clone, is a microblogging application that allows users to publ
   + Like count will be displayed on the bottom of each blog posts
 
 ### 5. Dashboard and Profile 
-  + Users have a private dashboard of all posts of their follows
+  + Users have a private dashboard of all posts and reblogs from their following list
   + Users have a public profile of their own blog posts and reblogs
 
 ### 6. Search Users 
