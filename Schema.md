@@ -34,6 +34,19 @@ column name     | data type | details
 * belongs_to `user`
 * belongs_to `follower`
 * index on `follower_id, user_id, unique: true`
+
+## Likes
+column name     | data type | details
+----------------|-----------|-----------------------
+`id` | bigint| not null, primary key
+`liker_id`| bigint | not null, indexed, foreign key
+`post_id`|bigint| not null, indexed, foreign key
+`created_at` | string    | not null
+`updated_at` | string    | not null
+
+* belongs_to `liker`
+* belongs_to `post`
+* index on `user_id, post_id, unique: true`
 ## Posts
 column name     | data type | details
 ----------------|-----------|-----------------------
