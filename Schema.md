@@ -24,7 +24,7 @@ column name     | data type | details
 * has_many `sent_messages`
 * has_many `received_messages`
 
-## Follows
+## `follows`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id`|bigint| not null, indexed, foreign key
@@ -35,7 +35,7 @@ column name     | data type | details
 * belongs_to `follower`
 * index on `follower_id, user_id, unique: true`
 
-## Likes
+## `likes`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id` | bigint| not null, primary key
@@ -47,14 +47,14 @@ column name     | data type | details
 * belongs_to `liker`
 * belongs_to `post`
 * index on `user_id, post_id, unique: true`
-## Posts
+
+## `posts`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id` | bigint| not null, primary key
 `author_id`| bigint | not null, indexed, foreign key
 `title`| string | 
-`content`| text | not null
-`image_url`| string | 
+`content`| text | not null| 
 `created_at` | string    | not null
 `updated_at` | string    | not null
 
@@ -79,7 +79,7 @@ column name     | data type | details
 * belongs_to `post`
 
 
-##Comments
+## `comments`
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id` | bigint | not null, indexed, foreign key
@@ -94,7 +94,7 @@ column name     | data type | details
 * belongs_to `post`
 * belongs_to `comment`
 
-##Direct Messages
+## `direct Messages` (BONUS FEATURE)
 column name     | data type | details
 ----------------|-----------|-----------------------
 `id` | bigint | not null, indexed, foreign key
