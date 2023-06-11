@@ -6,3 +6,4 @@ Mumblr is a clone of tumblr where users can share and interact with blog posts f
 [Link for live page](http://github.com/vincentpham123/mumblr)
 + [Feature List](https://github.com/vincentpham123/mumblr-/wiki/Feature-List)
 + [Schema](https://github.com/vincentpham123/mumblr-/wiki/Schema)
++ [Sample State](https://github.com/vincentpham123/mumblr-/wiki/sample-state)
