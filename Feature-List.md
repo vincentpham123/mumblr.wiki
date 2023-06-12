@@ -10,7 +10,7 @@ Mumblr, a Tumblr clone, is a microblogging application that allows users to publ
   + Users can't use certain features without logging in (creating posts, reblogs, comments, and likes)
 + Users will have an option to sign in at the top-right of the page
 
-###3. Following
+### 3. Following (2 days)
 + Users will be able to follow and unfollow other users
 + This will give populate a user's dashboard with blog posts from those followed users
 
