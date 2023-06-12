@@ -22,9 +22,9 @@ Mumblr, a Tumblr clone, is a microblogging application that allows users to publ
 + Users will be able to delete blog posts
 
 ### 5. Comments (1.5 days)
-+Users will be able to comment on blog posts
-+Total comments will be displayed at the bottom of each blog post. 
-+Users can edit, delete, and create posts as well as view all their comments
++ Users will be able to comment on blog posts
++ Total comments will be displayed at the bottom of each blog post. 
++ Users can edit, delete, and create posts as well as view all their comments
 
 ### 6. Likes (1.5 days)
   + Logged in users can like and unlike other blog posts
