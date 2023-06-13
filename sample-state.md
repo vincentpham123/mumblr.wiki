@@ -24,48 +24,48 @@
     users: {
       11: {
         id: 11,
-        username: "baby_yoda",  
+        userName: "baby_yoda",  
         email: "yoda@gmail.com",
-        first_name: "yoda",
-        last_name: "baby"
+        firstName: "yoda",
+        lastName: "baby"
       },
       25: {
         id: 25,
-        username: "new_coder",
+        userName: "new_coder",
         email: "coder@gmail.com",
-        first_name: "cod",
-        last_name: "er"
+        firstName: "cod",
+        lastName: "er"
       }
     },
     follows: {
         1:{
             id: 1,
             userId: 25,
-            follower_id: 11
+            followerIdd: 11
         }
     }
     likes: {
         1: {
            id: 1, 
            userId: 25,
-           post_id: 1 
+           postIdd: 1 
         }
     }
   },
   reblogs: {
     1: {
         id: 1,
-        reblooger_id: 25,
-        post_id: 1
+        rebloogerIdd: 25,
+        postId: 1
     }
   },
   comments: {
     1: {
         id: 1,
-        commenter_id: 25,
-        post_id: 1,
+        commenterId: 25,
+        postId: 1,
         content: "Welcome to Mumblr",
-        comment_id: null
+        commentId: null
     }
   }
  ,
