@@ -58,7 +58,7 @@
         rebloogerIdd: 25,
         postId: 1
     }
-  },
+  ,
   comments: {
     1: {
         id: 1,
@@ -67,6 +67,7 @@
         content: "Welcome to Mumblr",
         commentId: null
     }
+  }
   }
  ,
   session: { currentUserId: 25 }
