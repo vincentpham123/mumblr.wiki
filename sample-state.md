@@ -64,8 +64,7 @@
         id: 1,
         commenterId: 25,
         postId: 1,
-        content: "Welcome to Mumblr",
-        commentId: null
+        content: "Welcome to Mumblr"
     }
   }
   }
