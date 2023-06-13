@@ -86,7 +86,6 @@ column name     | data type | details
 `commenter_id` | bigint| not null, indexed, foreign key
 `post_id` | bigint| not null, indexed, foreign key 
 `content` | text| not null
-`comment_id`| bigint| foreign key
 `created_at` | string    | not null
 `updated_at` | string    | not null
 
