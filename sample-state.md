@@ -5,19 +5,19 @@
       1: {
         id: 1,
         title: 'Hi Mumblr'
-        body: "this is my first blog posts",
+        content: "this is my first blog posts",
         authorId: 11,
       },
       2: {
         id: 2,
         title:"I'm about to finish AA and"
-        body: "App Academy is the best",
+        content: "App Academy is the best",
         authorId: 25,
       },
       3: {
         id: 3,
         title: "getting used to Mumblr"
-        body: "this is my second posts",
+        content: "this is my second posts",
         authorId: 11,
       }
     },
@@ -51,13 +51,14 @@
            postIdd: 1 
         }
     }
-  },
+  ,
   reblogs: {
     1: {
         id: 1,
         rebloogerIdd: 25,
         postId: 1
     }
+  }
   ,
   comments: {
     1: {
@@ -66,7 +67,14 @@
         postId: 1,
         content: "Welcome to Mumblr"
     }
-  }
+    }
+  },
+  errors: {
+    login: ["Invalid username/password"]
+  },
+  ui: {
+    loading: true/false,
+    modal: true/false
   }
  ,
   session: { currentUserId: 25 }
