@@ -3,7 +3,7 @@
 ## HTML
 * `GET /` - `StaticPagesController#FrontendIndex`
 
-##API Endpoints
+## API Endpoints
 
 `users`
 * `GET /api/users/:id` - Returns the current user's information 
@@ -11,16 +11,17 @@
 * `DELETE /api/users` - Delete account 
 
 `session`
+* `GET /api/session` - Maintain session
 * `POST /api/session` - Log in 
 * `DELETE /api/session` - Log out
 
 `Follows`
 * `POST /api/follows` - Creates a new follow 
-* `Delete /api/follows` - Deletes a follow 
+* `DELETE /api/follows` - Deletes a follow 
 
 `Likes`
-* `Post /api/likes` - Creates a new like
-* `Delete /api/likes` - Deletes a like 
+* `POST /api/likes` - Creates a new like
+* `DELETE /api/likes` - Deletes a like 
 
 `Posts`
 * `GET /api/posts` - Returns posts index
