@@ -4,9 +4,9 @@
   * `dashboard` (displays random posts from users)
 * `/dashboard` 
   * `navbar` (displays current selection)
-* `dashboard/stuff_for_you`
+* `dashboard/stuffforyou`
   * `postsForUser` (displays posts and reblogged posts from followed List) 
-* `dashboard/your_stuff`
+* `dashboard/yourStuff`
   *postsOfUser` (displays posts and reblogged posts from current User)
 * `/new` 
   * `newForm` (displays form to create new post) 
