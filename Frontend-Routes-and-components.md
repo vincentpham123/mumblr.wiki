@@ -7,7 +7,7 @@
 * `dashboard/stuffforyou`
   * `postsForUser` (displays posts and reblogged posts from followed List) 
 * `dashboard/yourStuff`
-  *postsOfUser` (displays posts and reblogged posts from current User)
+  * `postsOfUser` (displays posts and reblogged posts from current User)
 * `/new` 
   * `newForm` (displays form to create new post) 
 * `/login`
